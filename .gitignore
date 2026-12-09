@@ -1,0 +1,35 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Hasil pengolahan video
+output/*
+!output/.gitkeep
+
+# File sementara
+temp/
+tmp/
+*.tmp
+
+# Informasi sensitif
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Konfigurasi editor
+.vscode/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+
+# File arsip
+*.zip

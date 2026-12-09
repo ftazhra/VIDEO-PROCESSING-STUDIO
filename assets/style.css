@@ -1,0 +1,146 @@
+
+.stApp {
+    background-color: #f5f7fb;
+    color: #172b4d;
+}
+
+.block-container {
+    max-width: 1440px;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #12243c;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3,
+[data-testid="stSidebar"] p,
+[data-testid="stSidebar"] label {
+    color: #e2e8f0;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 0.65rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] {
+    background: #ffffff;
+    padding: 0.8rem;
+    border-radius: 10px;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] p,
+[data-testid="stSidebar"] [data-testid="stFileUploader"] label {
+    color: #172b4d;
+}
+
+h1, h2, h3 {
+    color: #172b4d;
+    line-height: 1.4;
+}
+
+[data-testid="stMetric"] {
+    background: #ffffff;
+    border: 1px solid #e1e7ef;
+    border-radius: 12px;
+    padding: 1.1rem;
+    min-height: 105px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: clamp(1.1rem, 2vw, 1.7rem);
+    color: #172b4d;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748b;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: #ffffff;
+    border-radius: 12px;
+}
+
+.stButton button,
+.stDownloadButton button {
+    border-radius: 8px;
+    min-height: 42px;
+    padding: 0.65rem 1.1rem;
+    font-weight: 600;
+    white-space: normal;
+}
+
+.stButton button[kind="primary"] {
+    background-color: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.stButton button[kind="primary"]:hover {
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+[data-testid="stImage"] img,
+[data-testid="stVideo"] video {
+    border-radius: 8px;
+    object-fit: contain;
+    max-width: 100%;
+}
+
+.hero-section {
+    background: linear-gradient(
+        120deg,
+        #12243c,
+        #245db5
+    );
+    border-radius: 16px;
+    padding: 2.2rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+}
+
+.hero-section h1,
+.hero-section p {
+    color: #ffffff;
+}
+
+.hero-section h1 {
+    margin: 0 0 1rem;
+}
+
+.hero-section p {
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 1.5rem;
+    }
+
+    .hero-section {
+        padding: 1.3rem;
+    }
+
+    .hero-section h1 {
+        font-size: 1.6rem;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 0.8rem;
+    }
+}
+
+[data-testid="stSidebar"] [data-testid="stAlert"] p { color: #14532d; }
+[data-testid="stSidebar"] [data-testid="stVerticalBlock"] { gap: 0.65rem; }
+[data-testid="stSidebar"] hr { margin: 0.5rem 0; }
+[data-testid="stSidebar"] [data-testid="stSidebarContent"] { padding-top: 0.5rem; }
+[data-testid="stHeading"] a { display: none; }
